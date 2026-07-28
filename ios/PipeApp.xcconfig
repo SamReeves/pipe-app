@@ -1,0 +1,7 @@
+// PipeApp.xcconfig
+// Shared build settings
+
+SWIFT_VERSION = 5.0
+IPHONEOS_DEPLOYMENT_TARGET = 16.0
+CODE_SIGN_STYLE = Automatic
+SWIFT_EMIT_LOC_STRINGS = YES
